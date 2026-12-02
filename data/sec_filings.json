@@ -1,11 +1,21 @@
 {
-  "generated_at": "2026-12-01T05:42:12.693737+00:00",
+  "generated_at": "2026-12-02T05:41:48.835845+00:00",
   "source": "SEC EDGAR",
   "data_type": "Official SEC filing metadata",
   "watchlist_count": 10,
-  "filing_count": 2138,
+  "filing_count": 2139,
   "error_count": 0,
   "filings": [
+    {
+      "ticker": "BNAI",
+      "company": "Brand Engagement Network Inc.",
+      "cik": "0001838163",
+      "form": "8-K",
+      "filing_date": "2026-12-01",
+      "accession": "0001493152-26-054790",
+      "document": "form8-k.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/1838163/000149315226054790/form8-k.htm"
+    },
     {
       "ticker": "VCIG",
       "company": "VCI Global Ltd",
