@@ -1,11 +1,31 @@
 {
-  "generated_at": "2026-12-02T05:41:48.835845+00:00",
+  "generated_at": "2026-12-03T05:51:29.576378+00:00",
   "source": "SEC EDGAR",
   "data_type": "Official SEC filing metadata",
   "watchlist_count": 10,
-  "filing_count": 2139,
+  "filing_count": 2141,
   "error_count": 0,
   "filings": [
+    {
+      "ticker": "VCIG",
+      "company": "VCI Global Ltd",
+      "cik": "0001930510",
+      "form": "6-K",
+      "filing_date": "2026-12-02",
+      "accession": "0001213900-26-126000",
+      "document": "ea0314102-6k_vciglobal.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/1930510/000121390026126000/ea0314102-6k_vciglobal.htm"
+    },
+    {
+      "ticker": "SHFS",
+      "company": "SHF Holdings, Inc.",
+      "cik": "0001854963",
+      "form": "4",
+      "filing_date": "2026-12-02",
+      "accession": "0001949751-26-000004",
+      "document": "xslF345X06/primary_doc.xml",
+      "url": "https://www.sec.gov/Archives/edgar/data/1854963/000194975126000004/xslF345X06/primary_doc.xml"
+    },
     {
       "ticker": "BNAI",
       "company": "Brand Engagement Network Inc.",
