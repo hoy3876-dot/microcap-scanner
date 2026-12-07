@@ -1,11 +1,21 @@
 {
-  "generated_at": "2026-12-04T04:48:50.495584+00:00",
+  "generated_at": "2026-12-07T04:48:02.121112+00:00",
   "source": "SEC EDGAR",
   "data_type": "Official SEC filing metadata",
   "watchlist_count": 10,
   "filing_count": 2143,
   "error_count": 0,
   "filings": [
+    {
+      "ticker": "MOGU",
+      "company": "MOGU Inc.",
+      "cik": "0001743971",
+      "form": "6-K",
+      "filing_date": "2026-12-04",
+      "accession": "0001193125-26-487656",
+      "document": "fy2027_h1_er.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/1743971/000119312526487656/fy2027_h1_er.htm"
+    },
     {
       "ticker": "BNAI",
       "company": "Brand Engagement Network Inc.",
@@ -19025,16 +19035,6 @@
       "accession": "0001214659-21-007686",
       "document": "xslF345X03/marketforms-53452.xml",
       "url": "https://www.sec.gov/Archives/edgar/data/896493/000121465921007686/xslF345X03/marketforms-53452.xml"
-    },
-    {
-      "ticker": "GPUS",
-      "company": "Hyperscale Data, Inc.",
-      "cik": "0000896493",
-      "form": "4",
-      "filing_date": "2021-07-19",
-      "accession": "0001214659-21-007620",
-      "document": "xslF345X03/marketforms-53445.xml",
-      "url": "https://www.sec.gov/Archives/edgar/data/896493/000121465921007620/xslF345X03/marketforms-53445.xml"
     },
     {
       "ticker": "SHFS",
