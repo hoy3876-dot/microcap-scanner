@@ -1,11 +1,41 @@
 {
-  "generated_at": "2026-12-07T04:48:02.121112+00:00",
+  "generated_at": "2026-12-08T04:36:53.275014+00:00",
   "source": "SEC EDGAR",
   "data_type": "Official SEC filing metadata",
   "watchlist_count": 10,
-  "filing_count": 2143,
+  "filing_count": 2146,
   "error_count": 0,
   "filings": [
+    {
+      "ticker": "BNAI",
+      "company": "Brand Engagement Network Inc.",
+      "cik": "0001838163",
+      "form": "4",
+      "filing_date": "2026-12-07",
+      "accession": "0001493152-26-055731",
+      "document": "xslF345X06/ownership.xml",
+      "url": "https://www.sec.gov/Archives/edgar/data/1838163/000149315226055731/xslF345X06/ownership.xml"
+    },
+    {
+      "ticker": "GPUS",
+      "company": "Hyperscale Data, Inc.",
+      "cik": "0000896493",
+      "form": "8-K",
+      "filing_date": "2026-12-07",
+      "accession": "0001214659-26-015149",
+      "document": "p1252618k.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/896493/000121465926015149/p1252618k.htm"
+    },
+    {
+      "ticker": "MOGU",
+      "company": "MOGU Inc.",
+      "cik": "0001743971",
+      "form": "6-K",
+      "filing_date": "2026-12-07",
+      "accession": "0001193125-26-488860",
+      "document": "2026_share_repurchase.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/1743971/000119312526488860/2026_share_repurchase.htm"
+    },
     {
       "ticker": "MOGU",
       "company": "MOGU Inc.",
