@@ -1,11 +1,41 @@
 {
-  "generated_at": "2026-12-08T04:36:53.275014+00:00",
+  "generated_at": "2026-12-09T05:02:02.116331+00:00",
   "source": "SEC EDGAR",
   "data_type": "Official SEC filing metadata",
   "watchlist_count": 10,
-  "filing_count": 2146,
+  "filing_count": 2145,
   "error_count": 0,
   "filings": [
+    {
+      "ticker": "VEEA",
+      "company": "VEEA INC.",
+      "cik": "0001840317",
+      "form": "8-K",
+      "filing_date": "2026-12-08",
+      "accession": "0001213900-26-127742",
+      "document": "ea0314804-8k_veeainc.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/1840317/000121390026127742/ea0314804-8k_veeainc.htm"
+    },
+    {
+      "ticker": "SXTC",
+      "company": "China SXT Pharmaceuticals, Inc.",
+      "cik": "0001723980",
+      "form": "6-K",
+      "filing_date": "2026-12-08",
+      "accession": "0001213900-26-127693",
+      "document": "ea0314795-6k_china.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/1723980/000121390026127693/ea0314795-6k_china.htm"
+    },
+    {
+      "ticker": "SXTC",
+      "company": "China SXT Pharmaceuticals, Inc.",
+      "cik": "0001723980",
+      "form": "424B5",
+      "filing_date": "2026-12-08",
+      "accession": "0001213900-26-127483",
+      "document": "ea0314779-424b5_china.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/1723980/000121390026127483/ea0314779-424b5_china.htm"
+    },
     {
       "ticker": "BNAI",
       "company": "Brand Engagement Network Inc.",
@@ -3673,8 +3703,8 @@
       "form": "S-3",
       "filing_date": "2025-12-31",
       "accession": "0001214659-25-018718",
-      "document": "s1229250s3.htm",
-      "url": "https://www.sec.gov/Archives/edgar/data/896493/000121465925018718/s1229250s3.htm"
+      "document": "ex107.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/896493/000121465925018718/ex107.htm"
     },
     {
       "ticker": "SXTC",
@@ -4103,8 +4133,8 @@
       "form": "S-3",
       "filing_date": "2025-11-17",
       "accession": "0001214659-25-016805",
-      "document": "p117250s3.htm",
-      "url": "https://www.sec.gov/Archives/edgar/data/896493/000121465925016805/p117250s3.htm"
+      "document": "ex-filingfees.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/896493/000121465925016805/ex-filingfees.htm"
     },
     {
       "ticker": "GPUS",
@@ -19017,16 +19047,6 @@
       "url": "https://www.sec.gov/Archives/edgar/data/896493/000121465921007791/xslF345X03/marketforms-53466.xml"
     },
     {
-      "ticker": "GPUS",
-      "company": "Hyperscale Data, Inc.",
-      "cik": "0000896493",
-      "form": "4",
-      "filing_date": "2021-07-22",
-      "accession": "0001214659-21-007762",
-      "document": "xslF345X03/marketforms-53461.xml",
-      "url": "https://www.sec.gov/Archives/edgar/data/896493/000121465921007762/xslF345X03/marketforms-53461.xml"
-    },
-    {
       "ticker": "BNAI",
       "company": "Brand Engagement Network Inc.",
       "cik": "0001838163",
@@ -19035,36 +19055,6 @@
       "accession": "0001193125-21-220626",
       "document": "d467743d10q.htm",
       "url": "https://www.sec.gov/Archives/edgar/data/1838163/000119312521220626/d467743d10q.htm"
-    },
-    {
-      "ticker": "GPUS",
-      "company": "Hyperscale Data, Inc.",
-      "cik": "0000896493",
-      "form": "4",
-      "filing_date": "2021-07-21",
-      "accession": "0001864317-21-000012",
-      "document": "xslF345X03/primary_doc.xml",
-      "url": "https://www.sec.gov/Archives/edgar/data/896493/000186431721000012/xslF345X03/primary_doc.xml"
-    },
-    {
-      "ticker": "GPUS",
-      "company": "Hyperscale Data, Inc.",
-      "cik": "0000896493",
-      "form": "4",
-      "filing_date": "2021-07-21",
-      "accession": "0001214659-21-007713",
-      "document": "xslF345X03/marketforms-53455.xml",
-      "url": "https://www.sec.gov/Archives/edgar/data/896493/000121465921007713/xslF345X03/marketforms-53455.xml"
-    },
-    {
-      "ticker": "GPUS",
-      "company": "Hyperscale Data, Inc.",
-      "cik": "0000896493",
-      "form": "4",
-      "filing_date": "2021-07-21",
-      "accession": "0001214659-21-007686",
-      "document": "xslF345X03/marketforms-53452.xml",
-      "url": "https://www.sec.gov/Archives/edgar/data/896493/000121465921007686/xslF345X03/marketforms-53452.xml"
     },
     {
       "ticker": "SHFS",
