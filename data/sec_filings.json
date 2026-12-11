@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-10T18:47:21.936929+00:00",
+  "generated_at": "2026-12-11T19:59:32.684994+00:00",
   "source": "SEC EDGAR",
   "data_type": "Official SEC filing metadata",
   "watchlist_count": 10,
-  "filing_count": 2144,
+  "filing_count": 2142,
   "error_count": 0,
   "filings": [
     {
@@ -19015,26 +19015,6 @@
       "accession": "0001193125-21-224951",
       "document": "d168552d6k.htm",
       "url": "https://www.sec.gov/Archives/edgar/data/1743971/000119312521224951/d168552d6k.htm"
-    },
-    {
-      "ticker": "GPUS",
-      "company": "Hyperscale Data, Inc.",
-      "cik": "0000896493",
-      "form": "4",
-      "filing_date": "2021-07-26",
-      "accession": "0001864317-21-000013",
-      "document": "xslF345X03/primary_doc.xml",
-      "url": "https://www.sec.gov/Archives/edgar/data/896493/000186431721000013/xslF345X03/primary_doc.xml"
-    },
-    {
-      "ticker": "GPUS",
-      "company": "Hyperscale Data, Inc.",
-      "cik": "0000896493",
-      "form": "4",
-      "filing_date": "2021-07-26",
-      "accession": "0001214659-21-007821",
-      "document": "xslF345X03/marketforms-53473.xml",
-      "url": "https://www.sec.gov/Archives/edgar/data/896493/000121465921007821/xslF345X03/marketforms-53473.xml"
     },
     {
       "ticker": "BNAI",
