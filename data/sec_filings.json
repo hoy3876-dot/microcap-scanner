@@ -1,11 +1,51 @@
 {
-  "generated_at": "2026-12-11T19:59:32.684994+00:00",
+  "generated_at": "2026-12-14T19:55:16.195452+00:00",
   "source": "SEC EDGAR",
   "data_type": "Official SEC filing metadata",
   "watchlist_count": 10,
-  "filing_count": 2142,
+  "filing_count": 2146,
   "error_count": 0,
   "filings": [
+    {
+      "ticker": "SXTC",
+      "company": "China SXT Pharmaceuticals, Inc.",
+      "cik": "0001723980",
+      "form": "6-K",
+      "filing_date": "2026-12-14",
+      "accession": "0001213900-26-129164",
+      "document": "ea0315380-6k_china.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/1723980/000121390026129164/ea0315380-6k_china.htm"
+    },
+    {
+      "ticker": "KXIN",
+      "company": "Kaixin Holdings",
+      "cik": "0001713539",
+      "form": "6-K",
+      "filing_date": "2026-12-11",
+      "accession": "0001104659-26-136569",
+      "document": "tm2631744d1_6k.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/1713539/000110465926136569/tm2631744d1_6k.htm"
+    },
+    {
+      "ticker": "BNAI",
+      "company": "Brand Engagement Network Inc.",
+      "cik": "0001838163",
+      "form": "8-K",
+      "filing_date": "2026-12-11",
+      "accession": "0001493152-26-056491",
+      "document": "form8-k.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/1838163/000149315226056491/form8-k.htm"
+    },
+    {
+      "ticker": "BNAI",
+      "company": "Brand Engagement Network Inc.",
+      "cik": "0001838163",
+      "form": "DEF 14A",
+      "filing_date": "2026-12-11",
+      "accession": "0001493152-26-056474",
+      "document": "formdef14a.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/1838163/000149315226056474/formdef14a.htm"
+    },
     {
       "ticker": "VEEA",
       "company": "VEEA INC.",
@@ -4073,8 +4113,8 @@
       "form": "F-3",
       "filing_date": "2025-11-24",
       "accession": "0001104659-25-115398",
-      "document": "tm2532022d1_f3.htm",
-      "url": "https://www.sec.gov/Archives/edgar/data/1713539/000110465925115398/tm2532022d1_f3.htm"
+      "document": "tm2532022d1_ex-filingfees.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/1713539/000110465925115398/tm2532022d1_ex-filingfees.htm"
     },
     {
       "ticker": "VCIG",
