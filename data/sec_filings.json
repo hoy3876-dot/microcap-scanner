@@ -1,11 +1,41 @@
 {
-  "generated_at": "2026-12-14T19:55:16.195452+00:00",
+  "generated_at": "2026-12-15T23:42:16.040737+00:00",
   "source": "SEC EDGAR",
   "data_type": "Official SEC filing metadata",
   "watchlist_count": 10,
-  "filing_count": 2146,
+  "filing_count": 2148,
   "error_count": 0,
   "filings": [
+    {
+      "ticker": "SXTC",
+      "company": "China SXT Pharmaceuticals, Inc.",
+      "cik": "0001723980",
+      "form": "424B5",
+      "filing_date": "2026-12-15",
+      "accession": "0001213900-26-129509",
+      "document": "ea0315530-424b5_china.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/1723980/000121390026129509/ea0315530-424b5_china.htm"
+    },
+    {
+      "ticker": "SXTC",
+      "company": "China SXT Pharmaceuticals, Inc.",
+      "cik": "0001723980",
+      "form": "6-K",
+      "filing_date": "2026-12-15",
+      "accession": "0001213900-26-129508",
+      "document": "ea0315534-6k_china.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/1723980/000121390026129508/ea0315534-6k_china.htm"
+    },
+    {
+      "ticker": "GPUS",
+      "company": "Hyperscale Data, Inc.",
+      "cik": "0000896493",
+      "form": "DEF 14A",
+      "filing_date": "2026-12-14",
+      "accession": "0001214659-26-015429",
+      "document": "hdi121261def14a.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/896493/000121465926015429/hdi121261def14a.htm"
+    },
     {
       "ticker": "SXTC",
       "company": "China SXT Pharmaceuticals, Inc.",
@@ -19035,16 +19065,6 @@
       "accession": "0001214659-21-008012",
       "document": "xslF345X03/marketforms-53494.xml",
       "url": "https://www.sec.gov/Archives/edgar/data/896493/000121465921008012/xslF345X03/marketforms-53494.xml"
-    },
-    {
-      "ticker": "GPUS",
-      "company": "Hyperscale Data, Inc.",
-      "cik": "0000896493",
-      "form": "4",
-      "filing_date": "2021-07-27",
-      "accession": "0001214659-21-007877",
-      "document": "xslF345X03/marketforms-53483.xml",
-      "url": "https://www.sec.gov/Archives/edgar/data/896493/000121465921007877/xslF345X03/marketforms-53483.xml"
     },
     {
       "ticker": "MOGU",
