@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-15T23:42:16.040737+00:00",
+  "generated_at": "2026-12-16T14:46:03.246683+00:00",
   "source": "SEC EDGAR",
   "data_type": "Official SEC filing metadata",
   "watchlist_count": 10,
-  "filing_count": 2148,
+  "filing_count": 2147,
   "error_count": 0,
   "filings": [
     {
@@ -19055,16 +19055,6 @@
       "accession": "0001493152-21-018169",
       "document": "form10-q.htm",
       "url": "https://www.sec.gov/Archives/edgar/data/1854963/000149315221018169/form10-q.htm"
-    },
-    {
-      "ticker": "GPUS",
-      "company": "Hyperscale Data, Inc.",
-      "cik": "0000896493",
-      "form": "4",
-      "filing_date": "2021-07-30",
-      "accession": "0001214659-21-008012",
-      "document": "xslF345X03/marketforms-53494.xml",
-      "url": "https://www.sec.gov/Archives/edgar/data/896493/000121465921008012/xslF345X03/marketforms-53494.xml"
     },
     {
       "ticker": "MOGU",
