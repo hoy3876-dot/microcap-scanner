@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-16T14:46:03.246683+00:00",
+  "generated_at": "2026-12-17T10:22:47.569771+00:00",
   "source": "SEC EDGAR",
   "data_type": "Official SEC filing metadata",
   "watchlist_count": 10,
-  "filing_count": 2147,
+  "filing_count": 2146,
   "error_count": 0,
   "filings": [
     {
@@ -3773,8 +3773,8 @@
       "form": "S-3",
       "filing_date": "2025-12-31",
       "accession": "0001214659-25-018718",
-      "document": "ex107.htm",
-      "url": "https://www.sec.gov/Archives/edgar/data/896493/000121465925018718/ex107.htm"
+      "document": "s1229250s3.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/896493/000121465925018718/s1229250s3.htm"
     },
     {
       "ticker": "SXTC",
@@ -4203,8 +4203,8 @@
       "form": "S-3",
       "filing_date": "2025-11-17",
       "accession": "0001214659-25-016805",
-      "document": "ex-filingfees.htm",
-      "url": "https://www.sec.gov/Archives/edgar/data/896493/000121465925016805/ex-filingfees.htm"
+      "document": "p117250s3.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/896493/000121465925016805/p117250s3.htm"
     },
     {
       "ticker": "GPUS",
@@ -19025,16 +19025,6 @@
       "accession": "0001214659-21-008128",
       "document": "xslF345X03/marketforms-53521.xml",
       "url": "https://www.sec.gov/Archives/edgar/data/896493/000121465921008128/xslF345X03/marketforms-53521.xml"
-    },
-    {
-      "ticker": "GPUS",
-      "company": "Hyperscale Data, Inc.",
-      "cik": "0000896493",
-      "form": "4",
-      "filing_date": "2021-08-02",
-      "accession": "0001214659-21-008070",
-      "document": "xslF345X03/marketforms-53504.xml",
-      "url": "https://www.sec.gov/Archives/edgar/data/896493/000121465921008070/xslF345X03/marketforms-53504.xml"
     },
     {
       "ticker": "IPW",
