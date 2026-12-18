@@ -1,11 +1,21 @@
 {
-  "generated_at": "2026-12-17T10:22:47.569771+00:00",
+  "generated_at": "2026-12-18T09:58:10.955161+00:00",
   "source": "SEC EDGAR",
   "data_type": "Official SEC filing metadata",
   "watchlist_count": 10,
   "filing_count": 2146,
   "error_count": 0,
   "filings": [
+    {
+      "ticker": "SXTC",
+      "company": "China SXT Pharmaceuticals, Inc.",
+      "cik": "0001723980",
+      "form": "6-K",
+      "filing_date": "2026-12-17",
+      "accession": "0001213900-26-130494",
+      "document": "ea0315783-6k_china.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/1723980/000121390026130494/ea0315783-6k_china.htm"
+    },
     {
       "ticker": "SXTC",
       "company": "China SXT Pharmaceuticals, Inc.",
@@ -1693,8 +1703,8 @@
       "form": "F-3",
       "filing_date": "2026-07-07",
       "accession": "0001213900-26-075977",
-      "document": "ea029687401ex-fee.htm",
-      "url": "https://www.sec.gov/Archives/edgar/data/1723980/000121390026075977/ea029687401ex-fee.htm"
+      "document": "ea0296874-f3_chinasxt.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/1723980/000121390026075977/ea0296874-f3_chinasxt.htm"
     },
     {
       "ticker": "KXIN",
@@ -4393,8 +4403,8 @@
       "form": "F-3",
       "filing_date": "2025-11-10",
       "accession": "0001213900-25-108285",
-      "document": "ea026432701ex-fee_chinasxt.htm",
-      "url": "https://www.sec.gov/Archives/edgar/data/1723980/000121390025108285/ea026432701ex-fee_chinasxt.htm"
+      "document": "ea0264327-f3_chinasxt.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/1723980/000121390025108285/ea0264327-f3_chinasxt.htm"
     },
     {
       "ticker": "GPUS",
@@ -19015,16 +19025,6 @@
       "accession": "0001214659-21-008155",
       "document": "xslF345X03/marketforms-53528.xml",
       "url": "https://www.sec.gov/Archives/edgar/data/896493/000121465921008155/xslF345X03/marketforms-53528.xml"
-    },
-    {
-      "ticker": "GPUS",
-      "company": "Hyperscale Data, Inc.",
-      "cik": "0000896493",
-      "form": "4",
-      "filing_date": "2021-08-03",
-      "accession": "0001214659-21-008128",
-      "document": "xslF345X03/marketforms-53521.xml",
-      "url": "https://www.sec.gov/Archives/edgar/data/896493/000121465921008128/xslF345X03/marketforms-53521.xml"
     },
     {
       "ticker": "IPW",
