@@ -1,11 +1,21 @@
 {
-  "generated_at": "2026-12-18T09:58:10.955161+00:00",
+  "generated_at": "2026-12-21T11:04:18.752861+00:00",
   "source": "SEC EDGAR",
   "data_type": "Official SEC filing metadata",
   "watchlist_count": 10,
   "filing_count": 2146,
   "error_count": 0,
   "filings": [
+    {
+      "ticker": "GPUS",
+      "company": "Hyperscale Data, Inc.",
+      "cik": "0000896493",
+      "form": "8-K",
+      "filing_date": "2026-12-18",
+      "accession": "0001214659-26-015641",
+      "document": "o12172638k.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/896493/000121465926015641/o12172638k.htm"
+    },
     {
       "ticker": "SXTC",
       "company": "China SXT Pharmaceuticals, Inc.",
@@ -19015,16 +19025,6 @@
       "accession": "0001104659-21-100089",
       "document": "tm2123780d1_f3.htm",
       "url": "https://www.sec.gov/Archives/edgar/data/1713539/000110465921100089/tm2123780d1_f3.htm"
-    },
-    {
-      "ticker": "GPUS",
-      "company": "Hyperscale Data, Inc.",
-      "cik": "0000896493",
-      "form": "4",
-      "filing_date": "2021-08-04",
-      "accession": "0001214659-21-008155",
-      "document": "xslF345X03/marketforms-53528.xml",
-      "url": "https://www.sec.gov/Archives/edgar/data/896493/000121465921008155/xslF345X03/marketforms-53528.xml"
     },
     {
       "ticker": "IPW",
