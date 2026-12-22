@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-21T11:04:18.752861+00:00",
+  "generated_at": "2026-12-22T10:39:55.017340+00:00",
   "source": "SEC EDGAR",
   "data_type": "Official SEC filing metadata",
   "watchlist_count": 10,
-  "filing_count": 2146,
+  "filing_count": 2145,
   "error_count": 0,
   "filings": [
     {
@@ -19005,16 +19005,6 @@
       "accession": "0001214659-21-008225",
       "document": "xslF345X03/marketforms-53539.xml",
       "url": "https://www.sec.gov/Archives/edgar/data/896493/000121465921008225/xslF345X03/marketforms-53539.xml"
-    },
-    {
-      "ticker": "GPUS",
-      "company": "Hyperscale Data, Inc.",
-      "cik": "0000896493",
-      "form": "4",
-      "filing_date": "2021-08-05",
-      "accession": "0001214659-21-008183",
-      "document": "xslF345X03/marketforms-53532.xml",
-      "url": "https://www.sec.gov/Archives/edgar/data/896493/000121465921008183/xslF345X03/marketforms-53532.xml"
     },
     {
       "ticker": "KXIN",
