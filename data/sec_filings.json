@@ -1,11 +1,21 @@
 {
-  "generated_at": "2026-12-22T10:39:55.017340+00:00",
+  "generated_at": "2026-12-23T10:42:56.423031+00:00",
   "source": "SEC EDGAR",
   "data_type": "Official SEC filing metadata",
   "watchlist_count": 10,
   "filing_count": 2145,
   "error_count": 0,
   "filings": [
+    {
+      "ticker": "SHFS",
+      "company": "SHF Holdings, Inc.",
+      "cik": "0001854963",
+      "form": "8-K",
+      "filing_date": "2026-12-22",
+      "accession": "0001493152-26-057883",
+      "document": "form8-k.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/1854963/000149315226057883/form8-k.htm"
+    },
     {
       "ticker": "GPUS",
       "company": "Hyperscale Data, Inc.",
@@ -18995,16 +19005,6 @@
       "accession": "0001214659-21-008231",
       "document": "d87210sc13d.htm",
       "url": "https://www.sec.gov/Archives/edgar/data/896493/000121465921008231/d87210sc13d.htm"
-    },
-    {
-      "ticker": "GPUS",
-      "company": "Hyperscale Data, Inc.",
-      "cik": "0000896493",
-      "form": "4",
-      "filing_date": "2021-08-06",
-      "accession": "0001214659-21-008225",
-      "document": "xslF345X03/marketforms-53539.xml",
-      "url": "https://www.sec.gov/Archives/edgar/data/896493/000121465921008225/xslF345X03/marketforms-53539.xml"
     },
     {
       "ticker": "KXIN",
