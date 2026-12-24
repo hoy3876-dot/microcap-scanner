@@ -1,11 +1,41 @@
 {
-  "generated_at": "2026-12-23T10:42:56.423031+00:00",
+  "generated_at": "2026-12-24T10:49:52.995032+00:00",
   "source": "SEC EDGAR",
   "data_type": "Official SEC filing metadata",
   "watchlist_count": 10,
-  "filing_count": 2145,
+  "filing_count": 2148,
   "error_count": 0,
   "filings": [
+    {
+      "ticker": "BNAI",
+      "company": "Brand Engagement Network Inc.",
+      "cik": "0001838163",
+      "form": "8-K",
+      "filing_date": "2026-12-23",
+      "accession": "0001493152-26-058101",
+      "document": "form8-k.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/1838163/000149315226058101/form8-k.htm"
+    },
+    {
+      "ticker": "SXTC",
+      "company": "China SXT Pharmaceuticals, Inc.",
+      "cik": "0001723980",
+      "form": "6-K",
+      "filing_date": "2026-12-23",
+      "accession": "0001213900-26-132569",
+      "document": "ea0316434-6k_chinasxt.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/1723980/000121390026132569/ea0316434-6k_chinasxt.htm"
+    },
+    {
+      "ticker": "SXTC",
+      "company": "China SXT Pharmaceuticals, Inc.",
+      "cik": "0001723980",
+      "form": "6-K",
+      "filing_date": "2026-12-23",
+      "accession": "0001213900-26-132482",
+      "document": "ea0316444-6k_china.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/1723980/000121390026132482/ea0316444-6k_china.htm"
+    },
     {
       "ticker": "SHFS",
       "company": "SHF Holdings, Inc.",
