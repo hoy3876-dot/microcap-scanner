@@ -1,11 +1,31 @@
 {
-  "generated_at": "2026-12-28T12:12:46.290938+00:00",
+  "generated_at": "2026-12-29T11:30:10.335627+00:00",
   "source": "SEC EDGAR",
   "data_type": "Official SEC filing metadata",
   "watchlist_count": 10,
-  "filing_count": 2148,
+  "filing_count": 2150,
   "error_count": 0,
   "filings": [
+    {
+      "ticker": "GPUS",
+      "company": "Hyperscale Data, Inc.",
+      "cik": "0000896493",
+      "form": "8-K",
+      "filing_date": "2026-12-28",
+      "accession": "0001214659-26-015841",
+      "document": "w12282638k.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/896493/000121465926015841/w12282638k.htm"
+    },
+    {
+      "ticker": "SXTC",
+      "company": "China SXT Pharmaceuticals, Inc.",
+      "cik": "0001723980",
+      "form": "6-K",
+      "filing_date": "2026-12-28",
+      "accession": "0001213900-26-132837",
+      "document": "ea0316660-6k_china.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/1723980/000121390026132837/ea0316660-6k_china.htm"
+    },
     {
       "ticker": "BNAI",
       "company": "Brand Engagement Network Inc.",
