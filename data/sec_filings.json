@@ -1,11 +1,51 @@
 {
-  "generated_at": "2026-12-30T11:09:01.305369+00:00",
+  "generated_at": "2026-12-31T11:27:31.993188+00:00",
   "source": "SEC EDGAR",
   "data_type": "Official SEC filing metadata",
   "watchlist_count": 10,
-  "filing_count": 2150,
+  "filing_count": 2151,
   "error_count": 0,
   "filings": [
+    {
+      "ticker": "BNAI",
+      "company": "Brand Engagement Network Inc.",
+      "cik": "0001838163",
+      "form": "8-K",
+      "filing_date": "2026-12-30",
+      "accession": "0001493152-26-058915",
+      "document": "form8-k.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/1838163/000149315226058915/form8-k.htm"
+    },
+    {
+      "ticker": "BNAI",
+      "company": "Brand Engagement Network Inc.",
+      "cik": "0001838163",
+      "form": "8-K",
+      "filing_date": "2026-12-30",
+      "accession": "0001493152-26-058700",
+      "document": "form8-k.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/1838163/000149315226058700/form8-k.htm"
+    },
+    {
+      "ticker": "VEEA",
+      "company": "VEEA INC.",
+      "cik": "0001840317",
+      "form": "8-K",
+      "filing_date": "2026-12-30",
+      "accession": "0001213900-26-134145",
+      "document": "ea0316627-8k_veeainc.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/1840317/000121390026134145/ea0316627-8k_veeainc.htm"
+    },
+    {
+      "ticker": "GPUS",
+      "company": "Hyperscale Data, Inc.",
+      "cik": "0000896493",
+      "form": "8-K",
+      "filing_date": "2026-12-30",
+      "accession": "0001214659-26-016031",
+      "document": "o12302618k.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/896493/000121465926016031/o12302618k.htm"
+    },
     {
       "ticker": "GPUS",
       "company": "Hyperscale Data, Inc.",
@@ -1923,8 +1963,8 @@
       "form": "S-3",
       "filing_date": "2026-06-26",
       "accession": "0001213900-26-072701",
-      "document": "ea029595401ex-fee.htm",
-      "url": "https://www.sec.gov/Archives/edgar/data/1840317/000121390026072701/ea029595401ex-fee.htm"
+      "document": "ea0295954-s3_veea.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/1840317/000121390026072701/ea0295954-s3_veea.htm"
     },
     {
       "ticker": "VEEA",
@@ -19025,36 +19065,6 @@
       "accession": "0001214659-21-008329",
       "document": "xslF345X03/marketforms-53564.xml",
       "url": "https://www.sec.gov/Archives/edgar/data/896493/000121465921008329/xslF345X03/marketforms-53564.xml"
-    },
-    {
-      "ticker": "GPUS",
-      "company": "Hyperscale Data, Inc.",
-      "cik": "0000896493",
-      "form": "4",
-      "filing_date": "2021-08-09",
-      "accession": "0001864317-21-000014",
-      "document": "xslF345X03/primary_doc.xml",
-      "url": "https://www.sec.gov/Archives/edgar/data/896493/000186431721000014/xslF345X03/primary_doc.xml"
-    },
-    {
-      "ticker": "GPUS",
-      "company": "Hyperscale Data, Inc.",
-      "cik": "0000896493",
-      "form": "4",
-      "filing_date": "2021-08-09",
-      "accession": "0001214659-21-008280",
-      "document": "xslF345X03/marketforms-53555.xml",
-      "url": "https://www.sec.gov/Archives/edgar/data/896493/000121465921008280/xslF345X03/marketforms-53555.xml"
-    },
-    {
-      "ticker": "GPUS",
-      "company": "Hyperscale Data, Inc.",
-      "cik": "0000896493",
-      "form": "SC 13D",
-      "filing_date": "2021-08-09",
-      "accession": "0001214659-21-008231",
-      "document": "d87210sc13d.htm",
-      "url": "https://www.sec.gov/Archives/edgar/data/896493/000121465921008231/d87210sc13d.htm"
     },
     {
       "ticker": "KXIN",
