@@ -1,11 +1,21 @@
 {
-  "generated_at": "2026-12-31T11:27:31.993188+00:00",
+  "generated_at": "2027-01-01T11:42:24.698972+00:00",
   "source": "SEC EDGAR",
   "data_type": "Official SEC filing metadata",
   "watchlist_count": 10,
-  "filing_count": 2151,
+  "filing_count": 2152,
   "error_count": 0,
   "filings": [
+    {
+      "ticker": "VEEA",
+      "company": "VEEA INC.",
+      "cik": "0001840317",
+      "form": "8-K",
+      "filing_date": "2026-12-31",
+      "accession": "0001213900-26-134587",
+      "document": "ea0317152-8k_veea.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/1840317/000121390026134587/ea0317152-8k_veea.htm"
+    },
     {
       "ticker": "BNAI",
       "company": "Brand Engagement Network Inc.",
